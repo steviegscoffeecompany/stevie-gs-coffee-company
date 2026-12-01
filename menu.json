@@ -62,45 +62,50 @@
       ]
     },
     {
-      "name": "Specialty Coffee--Our version of Fall",
+      "name": "Winter Specialty Menu",
       "items": [
-    {
-      "name": "I Put a Spell on You!",
-      "description": "Cinnamon, honey, and cayenne chai latte",
-      "price": "$7.50"
+        {
+          "name": "Lady Winter",
+          "description": "White chocolate latte with our peppermint whip. Hot or iced."
+        },
+        {
+          "name": "The Nutcracker",
+          "description": "Chocolate, salted caramel, and coconut. Hot or iced."
+        },
+        {
+          "name": "Santa’s Boots",
+          "description": "Sweet cream latte topped with whipped cream, raspberry drizzle, and shimmer sugar. Hot or iced."
+        },
+        {
+          "name": "Charlie Brown",
+          "description": "Brown sugar and banana. Hot or iced."
+        },
+        {
+          "name": "The Queen Anne",
+          "description": "Cherry, chocolate, and Madagascar vanilla. Hot or iced."
+        },
+        {
+          "name": "Cookies for Santa",
+          "description": "Sugar cookie latte with peppermint whip. Hot or iced."
+        },
+        {
+          "name": "Gingersnap",
+          "description": "Gingerbread latte with toasted marshmallow cold foam. Hot or iced."
+        },
+        {
+          "name": "Candy Cane Matcha",
+          "description": "Madagascar vanilla matcha with candy cane whip."
+        },
+        {
+          "name": "Christmas in a Cup!",
+          "description": "Chai tea latte with cinnamon and caramel apple butter. Hot or iced."
+        },
+        {
+          "name": "Tangled Tinsel",
+          "description": "House-made cold brew topped with our peppermint whip. Iced only."
+        }
+      ]
     },
-    {
-      "name": "Another Glorious Morning",
-      "description": "Caramel apple butter latte with vanilla cold foam",
-      "price": "$7.50"
-    },
-    {
-      "name": "Just a Bunch of Pumpkin Spice",
-      "description": "Pumpkin spice latte with praline cold foam",
-      "price": "$7.50"
-    },
-    {
-      "name": "Winifred's Spell",
-      "description": "Raspberry & white chocolate latte",
-      "price": "$7.50"
-    },
-    {
-      "name": "I Smell Pumpkin!",
-      "description": "Pumpkin cinnamon roll topped with white chocolate cold foam and cinnamon (hot or iced)",
-      "price": "$7.50"
-    },
-    {
-      "name": "Black Flame Candle",
-      "description": "Our mocha sauce paired with our hazelnut syrup (hot or iced)",
-      "price": "$7.50"
-    },
-    {
-      "name": "Billy's Revival",
-      "description": "Matcha with white chocolate sauce and Madagascar vanilla (hot or iced)",
-      "price": "$7.50"
-    }
-  ]
-},
     {
       "name": "Chai & Tea",
       "items": [
