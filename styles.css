@@ -20,6 +20,12 @@
   }
 }
 
+.menu-section-price {
+  color: var(--berry);
+  font-size: .55em;
+  white-space: nowrap;
+}
+
 #contact-email {
   white-space: nowrap;
   font-size: clamp(16px, 2vw, 24px);

@@ -26,13 +26,15 @@ async function load(){
   (menu.sections||[]).forEach(sec=>{
     const box=document.createElement("article"); box.className="menu-box";
     const h=document.createElement("h3"); h.textContent=sec.name; box.appendChild(h);
+    if(sec.price){const price=document.createElement("small");price.className="menu-section-price";price.textContent=sec.price;h.append(" ",price);}
     if(!sec.items?.length){ const p=document.createElement("p");p.className="empty-note";p.textContent="Items and prices coming soon.";box.appendChild(p); }
     else sec.items.forEach(item=>{
       const row=document.createElement("div");row.className="menu-item";
       const left=document.createElement("div"); const strong=document.createElement("strong");strong.textContent=item.name;left.appendChild(strong);
       if(item.description){const small=document.createElement("small");small.textContent=item.description;left.appendChild(small);}
-      const price=document.createElement("strong");price.textContent=item.price||"";
-      row.append(left,price);box.appendChild(row);
+      row.appendChild(left);
+      if(item.price){const price=document.createElement("strong");price.textContent=item.price;row.appendChild(price);}
+      box.appendChild(row);
     });
     sections.appendChild(box);
   });
