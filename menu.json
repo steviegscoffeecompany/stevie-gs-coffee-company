@@ -63,6 +63,7 @@
     },
     {
       "name": "Winter Specialty Menu",
+      "price": "16oz $7.50",
       "items": [
         {
           "name": "Lady Winter",
@@ -223,26 +224,23 @@
     },
     {
       "name": "Bubble Waffles",
+      "price": "$12",
       "items": [
         {
           "name": "Banana Puddin'",
-          "description": "Lolli's nana puddin', fresh bananas and Nilla Wafers.",
-          "price": "$12.00"
+          "description": "Lolli's nana puddin', fresh bananas and Nilla Wafers."
         },
         {
           "name": "Nutella Melt",
-          "description": "Fresh strawberries drizzled with Nutella and topped with whipped cream and powdered sugar.",
-          "price": "$12.00"
+          "description": "Fresh strawberries drizzled with Nutella and topped with whipped cream and powdered sugar."
         },
         {
           "name": "Pumpkin Pie",
-          "description": "Pumpkin sauce, pecans, whipped cream and powdered sugar.",
-          "price": "$12.00"
+          "description": "Pumpkin sauce, pecans, whipped cream and powdered sugar."
         },
         {
           "name": "Apple Fritter",
-          "description": "Spiced apples and caramel drizzle, topped with whipped cream.",
-          "price": "$12.00"
+          "description": "Spiced apples and caramel drizzle, topped with whipped cream."
         }
       ]
     },
