@@ -63,7 +63,7 @@
     },
     {
       "name": "Winter Specialty Menu",
-      "price": "16oz $7.50",
+      "price": "16oz --$7.50",
       "items": [
         {
           "name": "Lady Winter",
